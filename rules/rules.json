@@ -1,0 +1,46 @@
+{
+  "rules": [
+    {
+      "id": "PORT_SCAN",
+      "description": "IF distinct destination ports from one source IP > threshold within window THEN raise alert",
+      "enabled": true,
+      "severity": "HIGH"
+    },
+    {
+      "id": "SYN_FLOOD",
+      "description": "IF TCP SYN packet count from one source IP > threshold within window THEN raise alert",
+      "enabled": true,
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "PING_FLOOD",
+      "description": "IF ICMP echo-request count from one source IP > threshold within window THEN raise alert",
+      "enabled": true,
+      "severity": "HIGH"
+    },
+    {
+      "id": "FAILED_CONNECTIONS",
+      "description": "IF TCP RST count from one source IP > threshold within window THEN raise alert",
+      "enabled": true,
+      "severity": "MEDIUM"
+    },
+    {
+      "id": "SUSPICIOUS_PORT",
+      "description": "IF source or destination port is in the suspicious-ports list THEN raise alert",
+      "enabled": true,
+      "severity": "MEDIUM"
+    },
+    {
+      "id": "BLACKLISTED_IP",
+      "description": "IF source or destination IP is in the blacklist THEN raise alert",
+      "enabled": true,
+      "severity": "CRITICAL"
+    },
+    {
+      "id": "SUSPICIOUS_KEYWORD",
+      "description": "IF payload contains a suspicious keyword/pattern THEN raise alert",
+      "enabled": true,
+      "severity": "HIGH"
+    }
+  ]
+}
